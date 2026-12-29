@@ -1,0 +1,48 @@
+{
+  "train": {
+    "rows": 5400,
+    "missing": {
+      "carat": 142,
+      "depth": 138,
+      "table": 140,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "cut": 198,
+      "color": 0,
+      "clarity": 171
+    },
+    "rows_with_any_missing": 742,
+    "class_counts": {
+      "Budget": 2001,
+      "Mid-range": 1924,
+      "Premium": 1475
+    },
+    "zero_dims": 2,
+    "dims_over_15mm": 1
+  },
+  "development": {
+    "rows": 1800,
+    "missing": {
+      "carat": 48,
+      "depth": 48,
+      "table": 37,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "cut": 63,
+      "color": 0,
+      "clarity": 56
+    },
+    "rows_with_any_missing": 235,
+    "class_counts": {
+      "Budget": 667,
+      "Mid-range": 642,
+      "Premium": 491
+    },
+    "zero_dims": 0,
+    "dims_over_15mm": 1
+  },
+  "carat_per_mm3_median": 0.006118428182163493,
+  "carat_volume_corr": 0.9988414566073892
+}

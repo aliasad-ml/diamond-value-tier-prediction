@@ -1,0 +1,8 @@
+{
+  "mean_conf_correct": 0.9646805361221371,
+  "mean_conf_wrong": 0.7453674992478123,
+  "share_errors_adjacent": 1.0,
+  "share_errors_with_missing": 0.18604651162790697,
+  "share_all_rows_with_missing": 0.13055555555555556,
+  "n_errors": 86
+}
